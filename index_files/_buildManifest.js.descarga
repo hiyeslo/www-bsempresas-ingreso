@@ -1,0 +1,147 @@
+self.__BUILD_MANIFEST = {
+  "/": [
+    "static/chunks/2tgww87ppzg--.js"
+  ],
+  "/_error": [
+    "static/chunks/1znibaqhc1cz1.js"
+  ],
+  "/backoffice": [
+    "static/chunks/0cybqvjril638.js"
+  ],
+  "/backoffice/beneficios": [
+    "static/chunks/0zo1ze_8kfpt7.js"
+  ],
+  "/backoffice/cargar-notificacion": [
+    "static/chunks/39m7wle0wr13t.js"
+  ],
+  "/backoffice/cargar-texto": [
+    "static/chunks/2gm3zdb9bggx8.js"
+  ],
+  "/backoffice/configuracion": [
+    "static/chunks/2ybxos40cju_f.js"
+  ],
+  "/backoffice/curado-de-libros": [
+    "static/chunks/2_9wgmr4p6h0g.js"
+  ],
+  "/backoffice/intercambios": [
+    "static/chunks/40o3epk4zpq_w.js"
+  ],
+  "/backoffice/listado-de-usuarios": [
+    "static/chunks/3_1bth2rvr1s_.js"
+  ],
+  "/backoffice/notificaciones": [
+    "static/chunks/0kmy1bz_t2s7h.js"
+  ],
+  "/backoffice/sorteos": [
+    "static/chunks/0mf7xcv5tx-p_.js"
+  ],
+  "/backoffice/textos": [
+    "static/chunks/0sw5kkk6nfcq1.js"
+  ],
+  "/backoffice/usuarios": [
+    "static/chunks/2dhem5b09z83h.js"
+  ],
+  "/backoffice/ver-notificacion": [
+    "static/chunks/2t4fzi-cco68h.js"
+  ],
+  "/club-pila-de-libros": [
+    "static/chunks/32nr0c0rcdhlx.js"
+  ],
+  "/club-pila-de-libros/beneficios": [
+    "static/chunks/3nl01g8hddp77.js"
+  ],
+  "/club-pila-de-libros/sorteos/ganadores-anteriores": [
+    "static/chunks/0mv3f1odwb0zf.js"
+  ],
+  "/club-pila-de-libros/sorteos/ultimo-ganador": [
+    "static/chunks/09_nsh5p-tbz5.js"
+  ],
+  "/club-pila-de-libros/suscripcion": [
+    "static/chunks/10l774e01-w__.js"
+  ],
+  "/club-pila-de-libros/textos": [
+    "static/chunks/1teepl0dmve14.js"
+  ],
+  "/club-pila-de-libros/textos/texto": [
+    "static/chunks/1op6ht6votqs0.js"
+  ],
+  "/confirmacion-suscripcion": [
+    "static/chunks/26bxf1sc6fzy0.js"
+  ],
+  "/gracias": [
+    "static/chunks/0wuf97rd18lwd.js"
+  ],
+  "/libro": [
+    "static/chunks/2ok3lkbjw06m-.js"
+  ],
+  "/libros-deseados": [
+    "static/chunks/3zw0g2_tzt_88.js"
+  ],
+  "/libros-ofrecidos": [
+    "static/chunks/04m3ik0uth-2o.js"
+  ],
+  "/me-quiero-asociar": [
+    "static/chunks/411wpqfityd86.js"
+  ],
+  "/notificaciones": [
+    "static/chunks/3iu9wfncebn1z.js"
+  ],
+  "/perfil": [
+    "static/chunks/2gm2wztzqkva5.js"
+  ],
+  "/perfil-publico": [
+    "static/chunks/43b_8gsp5vng6.js"
+  ],
+  "/que-es-pila-de-libros": [
+    "static/chunks/3om1ysppn-uj_.js"
+  ],
+  "/quiero-aportar": [
+    "static/chunks/2du9rdhk0192u.js"
+  ],
+  "/sentry-example-page": [
+    "static/chunks/18wa8v_-6e-q2.js"
+  ],
+  "__rewrites": {
+    "afterFiles": [],
+    "beforeFiles": [],
+    "fallback": []
+  },
+  "sortedPages": [
+    "/",
+    "/_app",
+    "/_error",
+    "/api/sentry-example-api",
+    "/backoffice",
+    "/backoffice/beneficios",
+    "/backoffice/cargar-notificacion",
+    "/backoffice/cargar-texto",
+    "/backoffice/configuracion",
+    "/backoffice/curado-de-libros",
+    "/backoffice/intercambios",
+    "/backoffice/listado-de-usuarios",
+    "/backoffice/notificaciones",
+    "/backoffice/sorteos",
+    "/backoffice/textos",
+    "/backoffice/usuarios",
+    "/backoffice/ver-notificacion",
+    "/club-pila-de-libros",
+    "/club-pila-de-libros/beneficios",
+    "/club-pila-de-libros/sorteos/ganadores-anteriores",
+    "/club-pila-de-libros/sorteos/ultimo-ganador",
+    "/club-pila-de-libros/suscripcion",
+    "/club-pila-de-libros/textos",
+    "/club-pila-de-libros/textos/texto",
+    "/confirmacion-suscripcion",
+    "/gracias",
+    "/libro",
+    "/libros-deseados",
+    "/libros-ofrecidos",
+    "/me-quiero-asociar",
+    "/notificaciones",
+    "/perfil",
+    "/perfil-publico",
+    "/que-es-pila-de-libros",
+    "/quiero-aportar",
+    "/sentry-example-page"
+  ]
+};self.__BUILD_MANIFEST_CB && self.__BUILD_MANIFEST_CB()
